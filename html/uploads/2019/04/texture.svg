@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="535px" height="359px" viewBox="0 0 535 359" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 53.2 (72643) - https://sketchapp.com -->
+    <title>Group 5</title>
+    <desc>Created with Sketch.</desc>
+    <g id="About-Us" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd" opacity="0.209999993">
+        <g id="History" transform="translate(0.000000, -1442.000000)" fill-rule="nonzero">
+            <g id="Group-5" transform="translate(0.000000, 1442.000000)">
+                <path d="M443.838718,182.310854 C494.18247,182.310854 534.994145,141.499179 534.994145,91.155427 C534.994145,40.8116748 494.18247,-2.84217094e-14 443.838718,-2.84217094e-14 L443.838718,182.310854 Z" id="Path" fill="#00715B" opacity="0.200000003"></path>
+                <path d="M352.45509,182.310854 C402.798842,182.310854 443.610517,141.499179 443.610517,91.155427 C443.610517,40.8116748 402.798842,-2.84217094e-14 352.45509,-2.84217094e-14 L352.45509,182.310854 Z" id="Path" fill="#51DBD6" transform="translate(398.032803, 91.155427) scale(-1, 1) translate(-398.032803, -91.155427) "></path>
+                <polygon id="Rectangle" fill="#51DBD6" points="234.97006 123.952096 352.475103 241.457139 234.97006 241.457139"></polygon>
+                <polygon id="Rectangle" fill="#00715B" opacity="0.200000003" points="234.97006 241.437126 352.475103 358.942169 234.97006 358.942169"></polygon>
+                <polygon id="Rectangle" fill="#51DBD6" points="0 123.934942 234.952906 358.905002 0 358.905002"></polygon>
+                <polygon id="Rectangle" fill="#00715B" opacity="0.200000003" points="117.48503 123.952096 234.990073 241.457139 117.48503 241.457139"></polygon>
+            </g>
+        </g>
+    </g>
+</svg>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="668px" height="510px" viewBox="0 0 668 510" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: sketchtool 53.2 (72643) - https://sketchapp.com -->
+    <title>79E976D0-1780-4410-81D6-ECD6BE21B5B5</title>
+    <desc>Created with sketchtool.</desc>
+    <defs>
+        <linearGradient x1="52.5207991%" y1="52.5167401%" x2="21.8065357%" y2="51.8944844%" id="linearGradient-1">
+            <stop stop-color="#000000" offset="0%"></stop>
+            <stop stop-color="#000000" stop-opacity="0" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="100%" y1="33.8311781%" x2="0%" y2="66.1688219%" id="linearGradient-2">
+            <stop stop-color="#000000" offset="0%"></stop>
+            <stop stop-color="#000000" stop-opacity="0" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="52.5207991%" y1="54.7166295%" x2="21.8065357%" y2="53.5504584%" id="linearGradient-3">
+            <stop stop-color="#000000" offset="0%"></stop>
+            <stop stop-color="#000000" stop-opacity="0" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="Other" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd" opacity="0.119999997">
+        <g id="Product-Template" transform="translate(0.000000, -823.000000)">
+            <g id="Group-4" transform="translate(0.000000, 703.000000)">
+                <g id="We-integrated-the-Google-Play-Store-with-some-of-the-following-telecos">
+                    <g id="Group-9" transform="translate(0.000000, 120.000000)">
+                        <polygon id="Rectangle" fill="url(#linearGradient-1)" points="0 437.412903 465 327.412903 465 423.412903 0 533.412903"></polygon>
+                        <polygon id="Rectangle" fill="url(#linearGradient-2)" points="0 134.51964 568 1.74803643e-15 568 188.48036 0 323"></polygon>
+                        <polygon id="Rectangle" fill="url(#linearGradient-3)" points="408 257.91828 668 196.412903 668 292.590323 408 354.095699"></polygon>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

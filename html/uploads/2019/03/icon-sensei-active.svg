@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="50px" height="50px" viewBox="0 0 50 50" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 53.2 (72643) - https://sketchapp.com -->
+    <title>sensei_active</title>
+    <desc>Created with Sketch.</desc>
+    <defs>
+        <linearGradient x1="50%" y1="100%" x2="50%" y2="0%" id="linearGradient-1">
+            <stop stop-color="#FF7B00" offset="0%"></stop>
+            <stop stop-color="#FFB200" offset="100%"></stop>
+        </linearGradient>
+        <polygon id="path-2" points="25 0 25 50 45 22.9685202 35.6005861 0"></polygon>
+        <linearGradient x1="100%" y1="100%" x2="0%" y2="100%" id="linearGradient-3">
+            <stop stop-color="#FFB200" stop-opacity="0.9" offset="0%"></stop>
+            <stop stop-color="#FF7B00" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="75.5102041%" y1="0%" x2="24.4897959%" y2="24.4944234%" id="linearGradient-4">
+            <stop stop-color="#FFB200" stop-opacity="0.8" offset="0%"></stop>
+            <stop stop-color="#FF7B00" offset="100%"></stop>
+        </linearGradient>
+        <polygon id="path-5" points="-5.32907052e-15 28 10.6143824 50 25 15"></polygon>
+        <linearGradient x1="100%" y1="100%" x2="0%" y2="100%" id="linearGradient-6">
+            <stop stop-color="#FFB200" stop-opacity="0.9" offset="0%"></stop>
+            <stop stop-color="#FF7B00" offset="100%"></stop>
+        </linearGradient>
+        <polygon id="path-7" points="8.64785156 36.0771484 14.3856176 50 35.6143824 50 50 15"></polygon>
+    </defs>
+    <g id="Homepage" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="Homepage-Alt-2" transform="translate(-695.000000, -3295.000000)">
+            <g id="The-most-powerful-platform-in-direct-carrier-billing" transform="translate(0.000000, 3192.000000)">
+                <g id="Tab_Sensei" transform="translate(335.000000, 103.000000)">
+                    <g id="Revenue-Accelerator" transform="translate(285.000000, 0.000000)">
+                        <g id="sensei_active" transform="translate(75.000000, 0.000000)">
+                            <g id="Path" transform="translate(35.000000, 25.000000) scale(1, -1) translate(-35.000000, -25.000000) ">
+                                <use fill="url(#linearGradient-1)" xlink:href="#path-2"></use>
+                                <use fill-opacity="0.6" fill="#000000" style="mix-blend-mode: overlay;" xlink:href="#path-2"></use>
+                            </g>
+                            <polygon id="Path" fill="url(#linearGradient-3)" transform="translate(15.000000, 25.000000) scale(-1, -1) translate(-15.000000, -25.000000) " points="5 -4.97379915e-14 5 50 25 22.9685202 15.6005861 -4.97379915e-14"></polygon>
+                            <g id="Path" transform="translate(12.500000, 32.500000) scale(-1, 1) translate(-12.500000, -32.500000) ">
+                                <use fill="url(#linearGradient-4)" xlink:href="#path-5"></use>
+                                <use fill-opacity="0.4" fill="#FFFFFF" style="mix-blend-mode: overlay;" xlink:href="#path-5"></use>
+                            </g>
+                            <g id="Path">
+                                <use fill="url(#linearGradient-6)" xlink:href="#path-7"></use>
+                                <use fill-opacity="0.1" fill="#000000" style="mix-blend-mode: overlay;" xlink:href="#path-7"></use>
+                            </g>
+                        </g>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

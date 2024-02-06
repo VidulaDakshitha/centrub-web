@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="190px" height="160px" viewBox="0 0 190 160" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 53.2 (72643) - https://sketchapp.com -->
+    <title>Group 31</title>
+    <desc>Created with Sketch.</desc>
+    <defs>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-1">
+            <stop stop-color="#FFFFFF" offset="0%"></stop>
+            <stop stop-color="#FFFFFF" stop-opacity="0.3" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="Other" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd" opacity="0.600000024">
+        <g id="Product-Template" transform="translate(-875.000000, -1880.000000)">
+            <g id="Group-13" transform="translate(0.000000, 1783.000000)">
+                <g id="Group-12" transform="translate(635.000000, 97.000000)">
+                    <g id="Group-11" transform="translate(240.000000, 0.000000)">
+                        <g id="Group-31" transform="translate(0.000000, -0.000000)">
+                            <polygon id="Rectangle" fill="url(#linearGradient-1)" points="95 -1.13686838e-13 190 33.6842105 190 160 -2.18713936e-14 160 -5.68434189e-14 33.6842105"></polygon>
+                            <rect id="Rectangle" fill="#FFFFFF" x="0" y="157" width="190" height="3"></rect>
+                        </g>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

@@ -1,0 +1,124 @@
+@media (max-width: 600px) {
+    #contact {
+        padding: 0px 20px !important;
+    }
+    #contact h3 {
+        font-size: 20px !important;
+        font-weight: 500 !important;
+    }
+    .single-page-header {
+        margin-bottom: 0px !important;
+    }
+    .mm-listview li:nth-child(6) a {
+        background-color: #2a2a2a !important;
+    }
+    .span.button,
+    button.button,
+    input[type=button],
+    input[type=submit],
+    a.button {
+        box-shadow: initial;
+    }
+    .boxed-list-headline {
+        margin-bottom: 20px !important;
+    }
+    .welcome-text {
+        margin-top: 50px !important;
+    }
+    .section-headline h3 {
+        margin-top: 10px !important;
+    }
+    .slick-slide {
+        height: 200px;
+    }
+    .slick-slide img {
+        height: 200px;
+    }
+    .mmenu-trigger {
+        margin: 0 20px 0px 20px !important;
+        top: 15px;
+        float: right;
+    }
+    .mmenu-trigger {
+        height: 0px;
+        width: 0px;
+        display: none;
+        position: relative;
+        margin: 0;
+        background-color: #eee;
+        border-radius: 4px;
+        cursor: pointer;
+    }
+    .hamburger {
+        padding: 0;
+        top: 16px;
+        left: 0px;
+        transform: scale(.67);
+        -moz-transform: scale(.7) translateY(4px);
+        position: relative;
+        display: inline-block;
+        cursor: pointer;
+        transition-property: opacity, filter;
+        transition-duration: .15s;
+        transition-timing-function: linear;
+        font: inherit;
+        color: inherit;
+        text-transform: none;
+        background-color: transparent;
+        border: 0;
+        margin: 0;
+        overflow: visible;
+    }
+    .hamburger-inner, .hamburger-inner::before, .hamburger-inner::after {
+        width: 33px;
+        height: 4px;
+        background-color: #fff !important;
+        border-radius: 4px;
+        position: absolute;
+        transition-property: transform;
+        transition-duration: .15s;
+        transition-timing-function: ease;
+    }
+}
+#header{
+    background: black !important;
+}
+#navigation ul li a, #navigation ul ul li a {
+    color: #fff !important;
+    cursor: pointer;
+}
+#header .right-side {
+    float: right;
+    text-align: right;
+    width: auto;
+    display: inline-block;
+    position: absolute;
+    right: 25px;
+    background-color: #000 !important;
+    flex: 1;
+}
+#header .icon-brand-facebook:before, #header .icon-brand-linkedin:before, #header .icon-material-outline-account-circle:before{
+    color: white !important;
+}
+#header .status-icon, .notification-avatar:after, .user-avatar:after {
+    position: absolute;
+    content: "";
+    height: 12px;
+    width: 12px;
+    background-color: black !important;
+    bottom: 0;
+    right: 0;
+    display: block;
+    border: 2px solid #fff;
+    box-shadow: 0 2px 3px rgb(0 0 0 / 30%);
+    border-radius: 50%;
+}
+
+
+#logo img {
+    height: auto !important;
+    width: 160px !important;
+    top: 50%;
+    position: relative;
+    transform: translate3d(0, -50%, 0);
+}

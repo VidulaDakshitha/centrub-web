@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="644px" height="585px" viewBox="0 0 644 585" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: sketchtool 53.2 (72643) - https://sketchapp.com -->
+    <title>19C14789-BD1F-4014-8389-617536361559</title>
+    <desc>Created with sketchtool.</desc>
+    <defs>
+        <linearGradient x1="100%" y1="0%" x2="0%" y2="100%" id="linearGradient-1">
+            <stop stop-color="#ABFCFF" offset="0%"></stop>
+            <stop stop-color="#15BDEF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="3.46389038%" y1="100%" x2="71.6328318%" y2="0%" id="linearGradient-2">
+            <stop stop-color="#1677B3" offset="0%"></stop>
+            <stop stop-color="#27EBDA" offset="100%"></stop>
+        </linearGradient>
+        <circle id="path-3" cx="450" cy="617" r="389"></circle>
+    </defs>
+    <g id="Other" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="Contact-Us" transform="translate(-796.000000, -328.000000)">
+            <g id="Left" transform="translate(735.000000, 100.000000)">
+                <g id="Oval">
+                    <use fill="url(#linearGradient-1)" xlink:href="#path-3"></use>
+                    <use fill="url(#linearGradient-2)" xlink:href="#path-3"></use>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

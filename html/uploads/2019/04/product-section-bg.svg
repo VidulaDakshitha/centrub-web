@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1440" height="430" viewBox="0 0 1440 430">
+    <defs>
+        <linearGradient id="b" x1="0%" y1="54.458%" y2="45.542%">
+            <stop offset="0%" stop-color="#1677B3"/>
+            <stop offset="100%" stop-color="#27EBDA"/>
+        </linearGradient>
+        <path id="a" d="M0 0h1440v430H0z"/>
+    </defs>
+    <g fill="none" fill-rule="evenodd">
+        <mask id="c" fill="#fff">
+            <use xlink:href="#a"/>
+        </mask>
+        <use fill="url(#b)" xlink:href="#a"/>
+        <g fill-rule="nonzero" mask="url(#c)" opacity=".1" style="mix-blend-mode:overlay">
+            <path fill="#51DBD6" d="M285 1l143 143H285z"/>
+            <path fill="#000" d="M428.273 286l143 143h-143z" opacity=".5" style="mix-blend-mode:overlay"/>
+            <path fill="#51DBD6" d="M.273 1l428 428h-428z"/>
+            <path fill="#000" d="M285.273 144l143 143h-143z" opacity=".5" style="mix-blend-mode:overlay"/>
+        </g>
+    </g>
+</svg>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="570px" height="240px" viewBox="0 0 570 240" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 53.2 (72643) - https://sketchapp.com -->
+    <title>Group 32</title>
+    <desc>Created with Sketch.</desc>
+    <defs>
+        <rect id="path-1" x="0" y="0" width="570" height="240"></rect>
+    </defs>
+    <g id="Solution" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="Group-32">
+            <mask id="mask-2" fill="white">
+                <use xlink:href="#path-1"></use>
+            </mask>
+            <use id="Mask" fill="#36B8AD" xlink:href="#path-1"></use>
+            <g id="Group-27" mask="url(#mask-2)" fill-rule="nonzero">
+                <g transform="translate(-130.000000, -61.000000)">
+                    <circle id="Oval" fill="#00715B" opacity="0.200000003" cx="130" cy="313.181818" r="53.1818182"></circle>
+                    <path d="M265.909091,106.363636 C295.280598,106.363636 319.090909,82.5533253 319.090909,53.1818182 C319.090909,23.810311 295.280598,0 265.909091,0 L265.909091,106.363636 Z" id="Path" fill="#00715B" opacity="0.200000003"></path>
+                    <path d="M212.727273,106.363636 C242.09878,106.363636 265.909091,82.5533253 265.909091,53.1818182 C265.909091,23.810311 242.09878,0 212.727273,0 L212.727273,106.363636 Z" id="Path" fill="#51DBD6" transform="translate(239.318182, 53.181818) scale(-1, 1) translate(-239.318182, -53.181818) "></path>
+                    <polygon id="Rectangle" fill="#51DBD6" points="195 106.363636 260 171.363636 195 171.363636"></polygon>
+                    <polygon id="Rectangle" fill="#000000" style="mix-blend-mode: overlay;" opacity="0.5" points="195 171.363636 260 236.363636 195 236.363636"></polygon>
+                    <polygon id="Rectangle" fill="#51DBD6" points="0 41.3636364 195 236.363636 0 236.363636"></polygon>
+                    <polygon id="Rectangle" fill="#00715B" opacity="0.200000003" points="260 236.363636 325 301.363636 260 301.363636"></polygon>
+                    <polygon id="Rectangle" fill="#00715B" opacity="0.200000003" points="130 106.363636 195 171.363636 130 171.363636"></polygon>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

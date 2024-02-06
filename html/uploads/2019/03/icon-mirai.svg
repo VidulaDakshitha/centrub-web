@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="52px" height="52px" viewBox="0 0 52 52" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 53.2 (72643) - https://sketchapp.com -->
+    <title>mirai_normal</title>
+    <desc>Created with Sketch.</desc>
+    <defs>
+        <linearGradient x1="50%" y1="0%" x2="32%" y2="100%" id="linearGradient-1">
+            <stop stop-color="#21E0D0" offset="0%"></stop>
+            <stop stop-color="#36B8AD" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="34.5679012%" y2="100%" id="linearGradient-2">
+            <stop stop-color="#21E0D0" offset="0%"></stop>
+            <stop stop-color="#36B8AD" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="29.1883455%" y2="100%" id="linearGradient-3">
+            <stop stop-color="#21E0D0" offset="0%"></stop>
+            <stop stop-color="#36B8AD" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="Homepage" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd" stroke-linejoin="round">
+        <g transform="translate(-979.000000, -3294.000000)" fill="#FFFFFF" id="The-most-powerful-platform-in-direct-carrier-billing" stroke-width="2">
+            <g transform="translate(0.000000, 3192.000000)">
+                <g id="Tab_Sakura" transform="translate(335.000000, 103.000000)">
+                    <g id="Payment-Facilitator" transform="translate(570.000000, 0.000000)">
+                        <g id="mirai_normal" transform="translate(75.000000, 0.000000)">
+                            <polygon id="Path" stroke="url(#linearGradient-1)" transform="translate(25.000000, 25.000000) scale(-1, 1) translate(-25.000000, -25.000000) " points="15.8574396 0 10 33.4557054 24.909275 50 40 33.4557054 33.9611105 0"></polygon>
+                            <polygon id="Path" stroke="url(#linearGradient-2)" transform="translate(10.000000, 18.000000) scale(-1, 1) translate(-10.000000, -18.000000) " points="4 0 -4.54747351e-13 31 20 36"></polygon>
+                            <polygon id="Path" stroke="url(#linearGradient-2)" points="34 0 30 31 50 36"></polygon>
+                            <polygon id="Path" stroke="url(#linearGradient-3)" transform="translate(10.000000, 15.500000) scale(-1, 1) translate(-10.000000, -15.500000) " points="4 0 -4.54747351e-13 31 20 22"></polygon>
+                            <polygon id="Path" stroke="url(#linearGradient-3)" points="34 0 30 31 50 22"></polygon>
+                        </g>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

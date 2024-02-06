@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="206px" height="146px" viewBox="0 0 206 146" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 53.2 (72643) - https://sketchapp.com -->
+    <title>Rectangle</title>
+    <desc>Created with Sketch.</desc>
+    <defs>
+        <linearGradient x1="52.5207991%" y1="54.7166295%" x2="21.8065357%" y2="53.5504584%" id="linearGradient-1">
+            <stop stop-color="#000000" offset="0%"></stop>
+            <stop stop-color="#000000" stop-opacity="0" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="Other" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd" opacity="0.119999997">
+        <g id="Developers" transform="translate(-772.000000, -1305.000000)" fill="url(#linearGradient-1)">
+            <g id="Group-9" transform="translate(1134.500000, 1215.000000) scale(-1, -1) translate(-1134.500000, -1215.000000) translate(772.000000, 960.000000)">
+                <polygon id="Rectangle" points="465 80.9182796 725 19.4129032 725 115.590323 465 177.095699"></polygon>
+            </g>
+        </g>
+    </g>
+</svg>

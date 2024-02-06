@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="565px" height="364px" viewBox="0 0 565 364" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 53.2 (72643) - https://sketchapp.com -->
+    <title>graphic</title>
+    <desc>Created with Sketch.</desc>
+    <defs>
+        <linearGradient x1="3.46389038%" y1="66.53125%" x2="71.6328318%" y2="33.46875%" id="linearGradient-1">
+            <stop stop-color="#1677B3" offset="0%"></stop>
+            <stop stop-color="#27EBDA" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="Homepage" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="Homepage-Alt-2" transform="translate(0.000000, -4562.000000)" fill="url(#linearGradient-1)">
+            <g id="Faster-growth-for-merchants;-smoother-experience-for-their-consumers" transform="translate(0.000000, 4116.000000)">
+                <g id="Left">
+                    <path d="M565,813.486034 C565,610.529101 397.150066,446 190.09668,446 C86.5699868,446 -7.15584327,487.132275 -75,553.634167 L-75,814 L565,813.486034 Z" id="graphic"></path>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>
